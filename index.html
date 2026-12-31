@@ -152,7 +152,19 @@
     @media (max-width: 1040px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero { grid-template-columns: 1fr; gap: 24px; } }
     @media (max-width: 700px) { .shell { width: min(100% - 28px, 1480px); } header { padding-top: 36px; } .toolbar { align-items: stretch; flex-direction: column; } .grid { grid-template-columns: 1fr; } .section-head { display: block; } .section-note { margin-top: 10px; } .preview { min-height: 165px; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card.run .preview-heading, .card.run .parallax-stage { animation: none !important; } }
-  </style>
+  
+.shell{width:100%;padding-inline:5%}.toolbar{padding-inline:5%}.hero{grid-template-columns:1.45fr 1fr}.stat{flex:1 1 36%}.stats{gap:8px}.filter{cursor:pointer}.lab{position:relative;height:240px;background:#e4e8df;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:14px;overflow:hidden;isolation:isolate;color:#1f352e;font-size:14px;--tone:#506b62;--sky:#e9c8a0;--h:0deg}
+.lab button,.lab input,.lab summary{border:none;border-radius:24px;font:inherit;color:inherit;background:white;padding:10px 14px;cursor:pointer;position:relative}.lab button[aria-pressed=true],.lab .collection{background:#243e34;color:white}.lab :focus-visible,.filter:focus-visible{outline:3px solid #bb4b0e;outline-offset:2px}.lab button{transition:.35s}.lab [hidden],[hidden]{display:none!important}.lab .art,dialog .art,.panes button{background:linear-gradient(154deg,transparent 55%,#203e39 55.3%),linear-gradient(33deg,#577563 40%,transparent 40.4%),radial-gradient(circle at 66% 31%,#fff0ce 0 7%,transparent 7.4%),linear-gradient(#9dbab9,#f6d39f 65%);background-size:cover;filter:hue-rotate(var(--h,0deg));transition:.55s;position:absolute;inset:0}
+.lab .art:nth-child(2),.panes button:nth-child(2){--h:115deg}.lab .art:nth-child(3),.panes button:nth-child(3){--h:216deg}
+.lab .slides,.lab .track,.lab .reveal,.lab .zoom{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;border-radius:0;padding:0;touch-action:pan-y}.lab .track{overflow-y:auto;overscroll-behavior:contain;outline-offset:-4px}.journey{height:330%}.pin{height:240px;position:sticky;top:0;overflow:hidden;background:#264336;color:white}.pin .art{opacity:.76;transition:none}.mast,.phase,.caption,.pin i{position:absolute}.mast{inset:0 0 auto;padding:13px;background:#224439;color:white;display:none}.phase,.caption,.slides strong,.reveal b,.zoom b{font:normal 30px Georgia;color:white;text-shadow:0 1px 6px #13251e;left:7%;bottom:15%}.phase{top:12%;bottom:auto;font-size:40px}.pin i{bottom:7%;left:7%;height:3px;background:white}.card:is(#W17,#PQ19) .mast{display:block}.card:is(#W17,#PQ19) .phase{display:none}#W29 .pin i{bottom:0;left:10%;width:2px}#W29 .phase,#W29 .caption{left:17%}#W29 .caption{background:#fff;color:#263c33;padding:12px 20px;text-shadow:none;font-size:20px}.lab .slides strong,.lab .slides small,.turn,.zoom b,.reveal b{position:absolute}.slides small{top:12%;left:7%;background:white;padding:4px 9px;border-radius:18px}.turn{right:5%;bottom:9%;display:flex;gap:4px}.turn button{padding:10px 12px}.slides .art:nth-child(2){opacity:0}.slides strong{font-size:clamp(20px,2vw,29px);max-width:58%;overflow-wrap:anywhere}.card:is(#W27,#PQ05) .slides{background:repeating-linear-gradient(90deg,#8fa598 0 5%,transparent 5% 95%,#81968c 95% 100%)}.card:is(#W27,#PQ05) .slides .art{inset:6% 9%;border-radius:10px}.card:is(#W27,#PQ05) .slides strong{left:13%}#W28 .slides:after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#fff2,transparent 17%,#fff3 18%);z-index:0}.turn{z-index:2}
+.lab details,.lab input{width:96%;background:white;border-radius:12px;overflow:hidden;flex:none}.lab summary{list-style:none;padding:9px 14px}.lab summary:after{content:'+';float:right}.lab details[open] summary:after{content:'−'}.lab details p{padding:0 14px 9px;margin:0;font-size:13px;line-height:1.4}.lab details .art{position:relative;width:48px;height:30px;display:inline-block;vertical-align:middle;margin-right:8px}.lab details[open]>div{animation:openBox .4s ease both}@keyframes openBox{from{max-height:0;opacity:0}to{max-height:85px;opacity:1}}#W18 details{border:1px solid #8b9e94}
+.lab .fill{padding:8px 10px 8px 24px;background:linear-gradient(90deg,#244538 50%,white 50%) right/205% 100%}.fill i{display:inline-grid;place-items:center;border-radius:50%;background:#d8dd9f;color:#26382f;width:36px;height:36px;font-style:normal;margin-left:16px;transition:.4s}.lab .fill:is(:hover,:focus-visible,[aria-pressed=true]){background-position:left;color:white}.fill:is(:hover,:focus-visible,[aria-pressed=true]) i{transform:rotate(45deg)}#W09 .fill:is(:hover,[aria-pressed=true]) i,#PQ12 .fill:is(:hover,[aria-pressed=true]) i{transform:translateX(5px)}#W08 .fill i{background:none;color:inherit}
+.caps,.caps>div,.switch>div:first-child,.panes,.trip,.tiles{display:flex;gap:5px;align-items:center}.caps{background:white;border-radius:28px;padding:5px}.caps button,.switch button{padding:10px;font-size:13px}.caps>div{animation:enter .45s both}#PQ01 .caps,#PQ01 .caps>div{flex-direction:column;border-radius:12px}.panes,.trip,.tiles{width:100%;height:85%}.lab .panes button,.lab .trip .art,.lab .tiles .art{position:relative;height:100%;flex:1;min-width:0;border-radius:9px;color:white;text-shadow:0 1px 5px #000;padding:4px}.lab .panes button[aria-pressed=true]{flex:4;background-color:transparent;background-image:linear-gradient(35deg,#2d5047 35%,#9aa998 35.5%,#e5bd91)}.lab .tiles.list{flex-direction:column}.lab .tiles.list .art{width:100%}.lab .trip .art,.mask b{display:block;animation:enter .7s both}.trip .art:nth-child(2){animation-delay:.15s}.trip .art:nth-child(3){animation-delay:.3s}.mask{overflow:hidden;font:25px Georgia}.lab .again{position:absolute;top:7%;right:6%;font-size:12px}#PQ18 .trip .art{animation:curtain 1s both}@keyframes curtain{from{clip-path:circle(0%)}to{clip-path:circle(80%)}}@keyframes enter{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
+.lab .spot{z-index:1}.lab .tip{position:absolute;top:22%;padding:8px;background:white;border-radius:6px}.lab .reveal b{left:0;bottom:0;width:100%;text-align:left;background:#203b36bb;padding:18px;transform:translateY(100%);transition:.45s;font-size:23px}.lab .reveal:is(:hover,:focus-visible,[aria-pressed=true]) b{transform:none}.reveal small,.zoom b{font:14px Arial}.reveal .art:nth-child(2){opacity:0}.reveal:is(:hover,[aria-pressed=true]) .art:nth-child(2){opacity:1}#PQ13 .reveal .art{border-radius:55% 0 55% 0}#PQ13 .reveal:hover .art{border-radius:0 55% 0 55%}.switch{width:96%;background:white;border-radius:16px;padding:8px}.lab .switch .art{position:relative;height:108px;border-radius:10px;margin:6px 0}.switch b{padding:6px;font-weight:500}.switch button{flex:1}#W10 .switch button{border-radius:12px 12px 0 0}#W10 .switch .art{height:64px}.lab input{padding:7px 12px}.lab details summary{border-radius:0}
+dialog{width:85vw;height:75vh;border:0;border-radius:12px}dialog::backdrop{background:#172623cf}dialog button{position:absolute;top:14px;right:14px;padding:12px 20px;cursor:pointer}.piece{display:inline-block;white-space:pre}.card.run:is([data-id="H19"],[data-id^="H2"]) .preview-heading{animation:none}.run .piece{animation:enter .55s both;animation-delay:calc(var(--i)*50ms)}[data-id=H20] .piece{animation-name:faded}[data-id=H21] .piece{animation-name:slid}[data-id=H22] .piece{animation-name:focused}[data-id=H24] .piece{animation-duration:.45s;animation-delay:calc(var(--i)*26ms)}@keyframes faded{from{opacity:0}}@keyframes slid{from{transform:translateX(-16px);opacity:0}}@keyframes focused{from{filter:blur(9px);opacity:0}}
+@media(max-width:1040px){.hero{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}}@media(max-width:700px){.shell{padding-inline:5%}.lab{padding:9px}.toolbar-wrap{position:static}.filters{gap:5px}.stat{min-width:0}.hero h1{font-size:clamp(32px,9vw,54px)}}
+@media(prefers-reduced-motion:reduce){.lab *,.run .piece{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
   <header>
@@ -163,9 +175,9 @@
         <div class="hero-copy">
           <p>Preview every reusable effect and component by name. This public gallery contains demonstrations only; complete Elementor and PHP source remains private.</p>
           <div class="stats">
-            <div class="stat"><strong>24</strong><span>Heading effects</span></div>
-            <div class="stat"><strong>09</strong><span>Background effects</span></div>
-            <div class="stat"><strong>08</strong><span>Reusable components</span></div>
+            <div class="stat"><strong>–</strong><span>Heading effects</span></div>
+            <div class="stat"><strong>–</strong><span>Background effects</span></div>
+            <div class="stat"><strong>–</strong><span>Components</span></div><div class="stat"><strong>–</strong><span>Pique studies</span></div>
           </div>
         </div>
       </div>
@@ -179,7 +191,7 @@
         <button class="filter" data-filter="all" aria-pressed="true">All</button>
         <button class="filter" data-filter="heading" aria-pressed="false">Headings</button>
         <button class="filter" data-filter="background" aria-pressed="false">Backgrounds</button>
-        <button class="filter" data-filter="component" aria-pressed="false">Components</button>
+        <button class="filter" data-filter="component" aria-pressed="false">Components</button><button class="filter" data-filter="study" aria-pressed="false">Pique studies</button>
       </div>
     </div>
   </div>
@@ -194,10 +206,10 @@
       <div class="grid" id="background-grid"></div>
     </section>
     <section class="section" data-section="component">
-      <div class="section-head"><h2>Elementor components</h2><p class="section-note">Complete reusable patterns with installation instructions. Normal page content remains editable in Elementor.</p></div>
+      <div class="section-head"><h2>Elementor components</h2><p class="section-note">Try the controls inside each demo. These are lightweight examples, not plugin downloads.</p></div>
       <div class="grid" id="component-grid"></div>
     </section>
-    <div class="empty" id="empty">No matching code found.</div>
+    <section class="section" data-section="study"><div class="section-head"><h2>Pique studies</h2><p class="section-note">W26 · Individual interaction studies, grouped in one collection.</p></div><div class="grid" id="study-grid"></div></section><dialog id="light"><div class="art"></div><form method="dialog"><button>Close ×</button></form></dialog><div class="empty" id="empty">No matching code found.</div>
   </main>
 
   <footer><div class="shell">Public effect preview only. Complete WordPress, Elementor and PHP source remains in the private repository.</div></footer>
@@ -205,23 +217,233 @@
 
   <script>
     const headings = [
-      ['H01','Gentle Rise','we-h-gentle-rise','A calm upward entrance.'],['H02','Soft Fade','we-h-soft-fade','Opacity-only entrance.'],['H03','Editorial Rise','we-h-rise','A stronger upward entrance.'],['H04','Soft Drop','we-h-drop','Arrives gently from above.'],['H05','Slide from Left','we-h-from-left','Moves in from the left.'],['H06','Slide from Right','we-h-from-right','Moves in from the right.'],['H07','Diagonal Rise','we-h-diagonal-rise','Moves diagonally into place.'],['H08','Quiet Zoom In','we-h-zoom-in','Grows gently into place.'],['H09','Quiet Zoom Out','we-h-zoom-out','Settles from a larger size.'],['H10','Focus Fade','we-h-blur-focus','Clears a soft blur.'],['H11','Focus Rise','we-h-blur-rise','Clears a blur while rising.'],['H12','Tilt and Rise','we-h-tilt-rise','A small rotation settles flat.'],['H13','Wipe Up','we-h-wipe-up','Uncovers from the bottom.'],['H14','Wipe Down','we-h-wipe-down','Uncovers from the top.'],['H15','Wipe Right','we-h-wipe-right','Uncovers from left to right.'],['H16','Wipe Left','we-h-wipe-left','Uncovers from right to left.'],['H17','Centre Open','we-h-centre-open','Opens outward from the centre.'],['H18','Soft Flip','we-h-soft-flip','A shallow perspective entrance.'],['H19','Word Rise','we-h-word-rise','Words rise in sequence.'],['H20','Word Fade','we-h-word-fade','Words fade in sequence.'],['H21','Word Slide','we-h-word-slide','Words slide in sequence.'],['H22','Word Focus','we-h-word-focus','Words sharpen in sequence.'],['H23','Letter Rise','we-h-letter-rise','Letters rise in sequence.'],['H24','YO·GÜD Reveal','we-h-yogud-reveal','A wider editorial reveal.']
+      ['H01','Gentle Rise','we-h-gentle-rise','A calm upward entrance.'],['H02','Soft Fade','we-h-soft-fade','Opacity-only entrance.'],['H03','Editorial Rise','we-h-rise','A stronger upward entrance.'],['H04','Soft Drop','we-h-drop','Arrives gently from above.'],['H05','Slide from Left','we-h-from-left','Moves in from the left.'],['H06','Slide from Right','we-h-from-right','Moves in from the right.'],['H07','Diagonal Rise','we-h-diagonal-rise','Moves diagonally into place.'],['H08','Quiet Zoom In','we-h-zoom-in','Grows gently into place.'],['H09','Quiet Zoom Out','we-h-zoom-out','Settles from a larger size.'],['H10','Focus Fade','we-h-blur-focus','Clears a soft blur.'],['H11','Focus Rise','we-h-blur-rise','Clears a blur while rising.'],['H12','Tilt and Rise','we-h-tilt-rise','A small rotation settles flat.'],['H13','Wipe Up','we-h-wipe-up','Uncovers from the bottom.'],['H14','Wipe Down','we-h-wipe-down','Uncovers from the top.'],['H15','Wipe Right','we-h-wipe-right','Uncovers from left to right.'],['H16','Wipe Left','we-h-wipe-left','Uncovers from right to left.'],['H17','Centre Open','we-h-centre-open','Opens outward from the centre.'],['H18','Soft Flip','we-h-soft-flip','A shallow perspective entrance.'],['H19','Word Rise','we-h-word-rise','Words rise in sequence.'],['H20','Word Fade','we-h-word-fade','Words fade in sequence.'],['H21','Word Slide','we-h-word-slide','Words slide in sequence.'],['H22','Word Focus','we-h-word-focus','Words sharpen in sequence.'],['H23','Letter Rise','we-h-letter-rise','Letters rise in sequence.'],['H24','Word Reveal','we-h-word-reveal','A wider editorial reveal.']
     ];
     const backgrounds = [
       ['P01','Background Gentle Rise','we-p-gentle-rise','Subtle upward background movement.'],['P02','Background Deep Rise','we-p-deep-rise','Stronger upward background movement.'],['P03','Background Reverse','we-p-reverse','Moves in the reverse direction.'],['P04','Background Drift Left','we-p-drift-left','Horizontal movement to the left.'],['P05','Background Drift Right','we-p-drift-right','Horizontal movement to the right.'],['P06','Background Diagonal','we-p-diagonal','Diagonal background movement.'],['P07','Background Zoom In','we-p-zoom-in','Slow background zoom in.'],['P08','Background Zoom Out','we-p-zoom-out','Slow background zoom out.'],['P09','Knox Gentle Float','we-p-knox-gentle-float','A restrained 60px image float with 1.1 overscan, synced smoothly to the full viewport pass.']
     ];
     const components = [
-      {id:'NAV01',name:'Fluid Full-screen Menu',description:'A transparent downward reveal, staggered menu links, contact details and scrolling text. Try the two-line menu icon.',preview:'fluid-menu'},
-      {id:'W08–W10',name:'Native Widget Details',description:'Arrow Turn, Circle Arrow and Outer Round Tabs for native Elementor widgets.',preview:'details'},
-      {id:'W04',name:'Accordion Carousel',description:'Expanding image cards using native editable Elementor carousel content.',preview:'accordion'},
-      {id:'P-EX',name:'Parallax Container Example',description:'A complete background section example with its own movement engine.',preview:'background'},
-      {id:'W07',name:'Image Heading Tabs',description:'Installable Elementor plugin with image tabs, rich panels and optional video.',preview:'tabs'},
-      {id:'W17',name:'Scroll Switch Header',description:'Transparent header that changes background, text colour, logo and height after scrolling.',preview:'header'},
-      {id:'W18',name:'One Box Accordion',description:'Keeps each Elementor Nested Accordion title and panel inside one continuous rounded outline.',preview:'onebox'},
-      {id:'W19',name:'Hover Image Box',description:'Single-image Elementor card with hover reveal, optional icon and button, and button-only or whole-box links.',preview:'hoverbox'}
-    ];
-
-    function headingCard(item) {
+  {
+    "id": "W29",
+    "name": "Brandigo Scroll Timeline",
+    "description": "Scroll in either direction to reveal milestones.",
+    "version": "1.0.0",
+    "preview": "brandigo-scroll-timeline"
+  },
+  {
+    "id": "W28",
+    "name": "VC Slider",
+    "description": "Move through four slides with glass strips and masked titles.",
+    "version": "1.0.0",
+    "preview": "brandigo-hero-slider"
+  },
+  {
+    "id": "W27",
+    "name": "Services Carousel - Feature",
+    "description": "Use the arrows or swipe to change the featured panel.",
+    "version": "1.2.0",
+    "preview": "services-feature"
+  },
+  {
+    "id": "W26",
+    "name": "Pique Effect Studies",
+    "description": "Explore the 20 interactive studies in this collection.",
+    "version": "1.0.0",
+    "preview": "pique-studies"
+  },
+  {
+    "id": "W25",
+    "name": "Hero Carousel",
+    "description": "Change slides while the title stays fixed.",
+    "version": "1.2.2",
+    "preview": "hero-carousel"
+  },
+  {
+    "id": "W24",
+    "name": "Capsule Menu",
+    "description": "Open the capsule, then move between its links.",
+    "version": "1.0.0",
+    "preview": "capsule"
+  },
+  {
+    "id": "W23",
+    "name": "Moving Process Accordion",
+    "description": "Choose a step to switch the image and open its text.",
+    "version": "1.1.1",
+    "preview": "moving"
+  },
+  {
+    "id": "W22",
+    "name": "Scroll Process",
+    "description": "Scroll inside the panel to move through the steps.",
+    "version": "1.1.8",
+    "preview": "process"
+  },
+  {
+    "id": "W21",
+    "name": "Custom Accordion",
+    "description": "Toggle numbered rows to expand the details.",
+    "version": "1.0.2",
+    "preview": "custom"
+  },
+  {
+    "id": "W20",
+    "name": "Staggered Container Entrance",
+    "description": "Replay the staggered entrance of three panels.",
+    "version": "1.0.1",
+    "preview": "stagger"
+  },
+  {
+    "id": "W19",
+    "name": "Hover Image Box",
+    "description": "Hover or focus the image to reveal the caption.",
+    "version": "1.3.1",
+    "preview": "hoverbox"
+  },
+  {
+    "id": "W18",
+    "name": "One Box Accordion",
+    "description": "Open a question to grow the rounded outline.",
+    "version": "1.0.1",
+    "preview": "onebox"
+  },
+  {
+    "id": "W17",
+    "name": "Scroll Switch Header",
+    "description": "Scroll inside the scene to switch the header.",
+    "version": "1.0.1",
+    "preview": "header"
+  },
+  {
+    "id": "W10",
+    "name": "Outer Round Tabs",
+    "description": "Choose a tab to change the rounded panel."
+  },
+  {
+    "id": "W09",
+    "name": "Circle Arrow",
+    "description": "Hover or tap to move the arrow inside the circle."
+  },
+  {
+    "id": "W08",
+    "name": "Arrow Turn",
+    "description": "Hover or tap to rotate the arrow."
+  },
+  {
+    "id": "W07",
+    "name": "Image Heading Tabs",
+    "description": "Switch image panels using the tabs.",
+    "version": "1.0.2",
+    "preview": "tabs"
+  },
+  {
+    "id": "W04",
+    "name": "Services Carousel - Accordion",
+    "description": "Hover or tap a panel to expand it.",
+    "version": "1.3.0",
+    "preview": "accordion"
+  },
+  {
+    "id": "REFIT",
+    "name": "Refit Fill Button",
+    "description": "Hover, focus or tap to fill the button and move the arrow."
+  },
+  {
+    "id": "P-EX",
+    "name": "Parallax Container",
+    "description": "Scroll inside the scene to move the landscape more slowly.",
+    "version": "1.0.1",
+    "preview": "background"
+  },
+  {
+    "id": "NAV01",
+    "name": "Fluid Full-screen Menu",
+    "description": "Try the full-screen menu."
+  }
+];
+const studies = [
+  {
+    "id": "PQ01",
+    "name": "Layered Mega Menu"
+  },
+  {
+    "id": "PQ02",
+    "name": "Pinned Image Expansion"
+  },
+  {
+    "id": "PQ03",
+    "name": "Masked Line Reveal"
+  },
+  {
+    "id": "PQ04",
+    "name": "Hero Crossfade"
+  },
+  {
+    "id": "PQ05",
+    "name": "Centered Image Carousel"
+  },
+  {
+    "id": "PQ06",
+    "name": "Dual Image Hover Card"
+  },
+  {
+    "id": "PQ07",
+    "name": "Image Parallax"
+  },
+  {
+    "id": "PQ08",
+    "name": "Scroll Colour Journey"
+  },
+  {
+    "id": "PQ09",
+    "name": "Scroll Step Image Link"
+  },
+  {
+    "id": "PQ10",
+    "name": "Image Hotspot Labels"
+  },
+  {
+    "id": "PQ11",
+    "name": "Quote Image Slider"
+  },
+  {
+    "id": "PQ12",
+    "name": "Pill Arrow Feedback"
+  },
+  {
+    "id": "PQ13",
+    "name": "Sculpted Media Mask"
+  },
+  {
+    "id": "PQ14",
+    "name": "Searchable Smooth Accordion"
+  },
+  {
+    "id": "PQ15",
+    "name": "Filter Layout Switch"
+  },
+  {
+    "id": "PQ16",
+    "name": "Gallery Lightbox"
+  },
+  {
+    "id": "PQ17",
+    "name": "Information Tooltip"
+  },
+  {
+    "id": "PQ18",
+    "name": "Intro Shape Curtain"
+  },
+  {
+    "id": "PQ19",
+    "name": "Context Header Contrast"
+  },
+  {
+    "id": "PQ20",
+    "name": "Damped Scroll Follow"
+  }
+];
+function headingCard(item) {
       const [id,name,className,description] = item;
       return `<article class="card run" data-type="heading" data-id="${id}" data-search="${id} ${name} ${className} ${description}"><div class="preview"><button class="replay" type="button">Replay</button><div class="preview-heading">A little motion.<br><em>A lasting impression.</em></div></div><div class="body"><div class="meta"><span class="code-id">${id}</span><span class="type">Heading</span></div><h3>${name}</h3><p class="description">${description}</p></div></article>`;
     }
@@ -229,27 +451,50 @@
       const [id,name,className,description] = item;
       return `<article class="card run" data-type="background" data-id="${id}" data-search="${id} ${name} ${className} ${description}"><div class="preview"><button class="replay" type="button">Replay</button><div class="parallax-stage"></div><div class="parallax-label">${name}</div></div><div class="body"><div class="meta"><span class="code-id">${id}</span><span class="type">Background</span></div><h3>${name}</h3><p class="description">${description}</p></div></article>`;
     }
-    function componentPreview(type) {
-      if (type === 'header') return '<div class="component-ui"><div class="mini-header"><span class="mark"></span><span class="nav"><i></i><i></i><i></i></span></div><div class="mini-header solid"><span class="mark"></span><span class="nav"><i></i><i></i><i></i></span></div></div>';
-      if (type === 'tabs') return '<div class="component-ui"><div class="mini-tabs"><span>First</span><span>Second</span><span>Third</span></div><div class="mini-panel"><i></i><i></i></div></div>';
-      if (type === 'accordion') return '<div class="mini-accordion"><i></i><i></i><i></i></div>';
-      if (type === 'onebox') return '<div class="component-ui"><div class="mini-panel" style="display:block;height:auto;padding:0;border-radius:14px;overflow:hidden"><div style="padding:12px 14px;border-bottom:1px solid var(--line);font-size:11px;font-weight:700">− &nbsp; TECHNICAL SPECS</div><div style="height:48px;margin:12px 14px;background:#dce2d8"></div></div><div class="mini-panel" style="display:block;height:auto;padding:12px 14px;border-radius:14px;font-size:11px;font-weight:700">+ &nbsp; SAFETY INFORMATION</div></div>';
-      if (type === 'hoverbox') return '<div class="mini-hover-box" tabindex="0"><div class="mini-hover-caption"><div class="mini-hover-title">Hover Image Box</div><div class="mini-hover-reveal"><span><span class="mini-hover-text">Move over the image to reveal the supporting text.</span></span></div></div></div>';
-      if (type === 'details') return '<div class="mini-details"><i>↗</i><i>→</i><i>↘</i></div>';
-      return '<div class="parallax-stage"></div><div class="parallax-label">Background section</div>';
-    }
-    function componentCard(item) {
-      if (item.preview === 'fluid-menu') return `<article id="fluid-fullscreen-menu" class="card" data-type="component" data-id="NAV01" data-search="NAV01 Fluid Full-screen Menu mobile tablet lovera navigation transparent drawer"><div class="body"><div class="meta"><span class="code-id">NAV01</span><span class="type">Navigation demo</span></div><h3>Fluid Full-screen Menu</h3><p class="description">Click the two-line icon. Try Services, close, reopen or press Escape.</p></div><iframe loading="eager" title="Fluid Full-screen Menu interactive demonstration" src="navigation/fluid-fullscreen-menu/preview.html" style="display:block;width:100%;height:550px;border:0"></iframe><div class="body"><a class="action primary" href="navigation/fluid-fullscreen-menu/preview.html" target="_blank" rel="noopener">Open full-size demo ↗</a><p class="description" style="margin-top:12px">Live demonstration only. Installation source stays private.</p></div></article>`;
+    function demo(item){
+ const id=item.id, title=item.name, picture='<div class="art"></div>', flag='<b class="flag">04 / Studio</b>',words=['Gather','Shape','Launch','Reflect'],buttons=(a)=>a.map((v,i)=>`<button type="button" data-n="${i}" aria-pressed="${!i}">${v}</button>`).join(''),tabs=buttons(words.slice(0,3)),steps=['Define the direction.','Explore a visual language.','Bring the work to life.'],nav='<div class="turn"><button type="button" aria-label="Previous">←</button><button type="button" aria-label="Next">→</button></div>'
+ let html='',hint='Click to explore'
+ if(['W29','W22','W17','P-EX','PQ02','PQ07','PQ08','PQ09','PQ19','PQ20'].includes(id)){
+ hint='Scroll inside the preview'
+ html=`<div class="track" tabindex="0" aria-label="${title}"><div class="journey"><div class="pin">${picture}<div class="mast">Atelier &nbsp; / &nbsp; Menu</div><span class="phase">01</span><span class="caption">Gather</span><i></i></div></div></div>`
+ }else if(['W18','W21','W23','PQ14'].includes(id)){
+ html=(id==='PQ14'?'<input type="search" aria-label="Filter questions" placeholder="Find a step">':'')+words.slice(0,3).map((x,i)=>`<details><summary>${id==='W21'?'0'+(i+1)+' / ':''}${x}</summary><div><p>${id==='W23'?picture:''}${steps[i]}</p></div></details>`).join('')
+ }else if(['W25','W27','W28','PQ04','PQ05','PQ11'].includes(id)){
+ html='<div class="slides">'+picture+picture+'<strong>Gather</strong><small>01 / 04</small>'+nav+'</div>';hint='Use arrows or swipe'
+ }else if(['W08','W09','REFIT','PQ12'].includes(id)){
+ html='<button class="fill" aria-pressed="false">Explore <i>↗</i></button>';hint='Hover or tap'
+ }else if(id==='W24'||id==='PQ01'){
+ html='<div class="caps"><button aria-expanded="false" aria-label="Toggle navigation">☰</button><div hidden>'+buttons(['Work','About','News'])+'</div></div>'
+ }else if(id==='W04'){
+ html='<div class="panes">'+buttons(['01','02','03'])+'</div>';hint='Hover or tap'
+ }else if(id==='W26'){
+ html='<button class="collection">Explore all 20 studies →</button>'
+ }else if(id==='W20'||id==='PQ03'||id==='PQ18'){
+ html=(id==='PQ03'?'<div class="mask"><b>Less, but better.</b></div>':'<div class="trip">'+picture.repeat(id==='W20'?3:1)+'</div>')+'<button class="again">Replay ↻</button>'
+ }else if(id==='PQ10'||id==='PQ17'){
+ html=picture+'<button class="spot" aria-expanded="false" aria-label="Show detail">+</button><span class="tip" hidden>Mountain ridge</span>'
+ }else if(id==='PQ15'){
+ html='<div>'+buttons(['Grid','List'])+'</div><div class="tiles">'+picture.repeat(3)+'</div>'
+ }else if(id==='PQ16'){
+ html='<button class="zoom" aria-label="Open landscape">'+picture+'<b>Enlarge ↗</b></button>'
+ }else if(id==='PQ06'||id==='PQ13'||id==='W19'){
+ html='<button class="reveal" aria-pressed="false">'+picture+(id==='PQ06'?picture:'')+'<b>Highlands<br><small>Explore the ridge ↗</small></b></button>';hint='Hover or tap'
+ }else{
+ html=`<div class="switch"><div>${tabs}</div>${picture}<b>${steps[0]}</b></div>`
+ }
+ return `<article class="card" id="${id}" data-id="${id}" data-type="${id.startsWith('PQ')?'study':'component'}" data-search="${id} ${title} ${item.description||''} ${id.startsWith('PQ')?'Pique W26':id==='W28'?'Brandigo Hero Slider':/^W(08|09|10)$/.test(id)?'Native Widget Details':''}"><div class="lab">${html}</div><div class="body"><div class="meta"><span class="code-id">${id}</span><span class="type">${id.startsWith('PQ')?'W26 · Pique':item.version?'v'+item.version:'Interactive'}</span></div><h3>${title}</h3><p class="description">${item.description||hint}</p></div></article>`
+}
+function componentCard(item){
+      if (item.id === 'NAV01') return `<article id="fluid-fullscreen-menu" class="card" data-type="component" data-id="NAV01" data-search="NAV01 Fluid Full-screen Menu mobile tablet lovera navigation transparent drawer"><div class="body"><div class="meta"><span class="code-id">NAV01</span><span class="type">Navigation demo</span></div><h3>Fluid Full-screen Menu</h3><p class="description">Click the two-line icon. Try Services, close, reopen or press Escape.</p></div><iframe loading="lazy" title="Fluid Full-screen Menu interactive demonstration" src="navigation/fluid-fullscreen-menu/preview.html" style="display:block;width:100%;height:550px;border:0"></iframe><div class="body"><a class="action primary" href="navigation/fluid-fullscreen-menu/preview.html" target="_blank" rel="noopener">Open full-size demo ↗</a><p class="description" style="margin-top:12px">Live demonstration only. Installation source stays private.</p></div></article>`;
 
 
-      return `<article class="card" data-type="component" data-id="${item.id}" data-search="${item.id} ${item.name} ${item.description}"><div class="preview component-preview">${componentPreview(item.preview)}</div><div class="body"><div class="meta"><span class="code-id">${item.id}</span><span class="type">Component</span></div><h3>${item.name}</h3><p class="description">${item.description}</p></div></article>`;
-    }
-
+return demo(item)}
     document.getElementById('heading-grid').innerHTML = headings.map(headingCard).join('');
     document.getElementById('background-grid').innerHTML = backgrounds.map(backgroundCard).join('');
     document.getElementById('component-grid').innerHTML = components.map(componentCard).join('');
 
-    let activeFilter = 'all';
+    document.getElementById('study-grid').innerHTML=studies.map(demo).join('');
+let activeFilter = 'all';
     const search = document.getElementById('search');
     const notice = document.getElementById('notice');
     function applyFilters() {
@@ -291,8 +536,45 @@
         window.setTimeout(() => { notice.textContent = ''; }, 2500);
       }
     });
-  </script>
+  function init(){
+const $=(s,e=document)=>e.querySelector(s),all=(s,e=document)=>[...e.querySelectorAll(s)],reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
+all('.stat strong').forEach((e,i)=>e.textContent=[headings,backgrounds,components,studies][i].length)
+all('.preview-heading').forEach(e=>{
+ let n=Number(e.closest('article').dataset.id.slice(1)),i=0
+ if(n<19)return
+ for(let t of [e.firstChild,e.lastElementChild.firstChild]){
+ let frag=document.createDocumentFragment()
+ for(let word of t.textContent.split(n<23?/( )/:'')){
+ let p=document.createElement('span');p.className='piece';p.style.setProperty('--i',i++);p.textContent=word;frag.append(p)}
+ t.replaceWith(frag)}
+})
+let words=['Gather','Shape','Launch','Reflect']
+function play(e){if(!reduced)e.animate([{opacity:0,transform:'translateY(14px)',clipPath:'inset(0 0 95%)'},{opacity:1,transform:'none',clipPath:'inset(0)'}],{duration:470})}
+function filter(k){search.value='';$('.filter[data-filter="'+k+'"]').click();$('.toolbar-wrap').scrollIntoView()}
+if(['component','study','heading','background'].includes(location.hash.slice(1)))filter(location.hash.slice(1))
+all('.filter').forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.filter);all('.trip .art,.mask b').forEach(e=>e.getAnimations().forEach(a=>{a.cancel();a.play()}))}))
+all('.lab').forEach(el=>{
+ let id=el.closest('article').id,q=s=>$(s,el),on=(s,fn)=>{if(q(s))q(s).onclick=fn}
+ on('.collection',()=>filter('study'))
+ on('.again',()=>all('.art,.mask b',el).forEach(t=>{t.style.animation='none';void t.offsetWidth;t.style.animation=''}))
+ on('.zoom',()=>$('#light').showModal())
+ for(let b of all('.reveal,.fill',el))b.onclick=()=>b.ariaPressed=b.ariaPressed==='true'?'false':'true'
+ for(let b of all('.spot,.caps>button',el))b.onclick=()=>{let open=b.nextElementSibling.hidden;b.nextElementSibling.hidden=!open;b.ariaExpanded=String(open);b.textContent=open?'×':id==='W24'||id==='PQ01'?'☰':'+'}
+ if(q('input'))q('input').oninput=e=>all('details',el).forEach(d=>d.hidden=!d.textContent.toLowerCase().includes(e.target.value.toLowerCase()))
+ all('details',el).forEach(d=>d.ontoggle=()=>{if(d.open)all('details',el).forEach(t=>{if(t!==d)t.open=false})})
+ all('[data-n]',el).forEach(b=>{b.onclick=()=>{let n=Number(b.dataset.n);all('[data-n]',el).forEach(v=>v.ariaPressed=String(b===v));if(q('.tiles'))q('.tiles').classList.toggle('list',!!n);if(q('.switch')){q('b').textContent=['Define the direction.','Explore a visual language.','Bring the work to life.'][n];q('.art').style.setProperty('--h',n*100+'deg');play(q('b'))}};if(q('.panes')||q('.caps'))b.onpointerenter=e=>{if(e.pointerType==='mouse')b.click()}})
+ if(q('.slides')){
+ let n=0,x,slide=d=>{n=(n+d+4)%4;let art=all('.art',el);art[n%2].style.setProperty('--h',n*78+'deg');art[1].style.opacity=n%2;q('strong').textContent=id==='W25'?'Still life':id==='PQ11'?['“So clear.”','“A new lens.”','“So precise.”','“Loved it.”'][n]:words[n];q('small').textContent='0'+(n+1)+' / 04';if(id!=='W25')play(q('strong'));if(['W27','PQ05'].includes(id)&&!reduced)art[n%2].animate([{transform:`translateX(${d*50}px) scale(.85)`},{transform:'none'}],420)}
+ on('.turn button',()=>slide(-1));on('.turn button:last-child',()=>slide(1));el.onpointerdown=e=>x=e.clientX;el.onpointerup=e=>{if(Math.abs(x-e.clientX)>40)slide(x>e.clientX?1:-1)}
+ }
+ if(q('.track')){
+ let t=q('.track'),last=-1;t.onscroll=()=>{let p=t.scrollTop/Math.max(1,t.scrollHeight-t.clientHeight),n=Math.min(3,Math.floor(p*4)),art=q('.art');if(id==='W29')q('i').style.height=p*100+'%';else q('i').style.width=p*86+'%'
+ if(!reduced)art.style.transform=id==='PQ02'?`scale(${.42+.58*p})`:`scale(1.5) translateY(${15-30*p}%)`
+ if(n!==last){last=n;q('.caption').textContent=words[n];q('.phase').textContent='0'+(n+1);if(!['P-EX','PQ07','PQ02'].includes(id))art.style.setProperty('--h',n*80+'deg');play(q('.caption'));let dark=id==='PQ19'?n%2:p>.15;q('.mast').style.background=dark?'white':'#22372c';q('.mast').style.color=dark?'#22372c':'white'}};t.onscroll()
+ }
+})
+if('IntersectionObserver' in window&&!reduced){let observer=new IntersectionObserver(es=>es.forEach(({target,isIntersecting})=>{if(isIntersecting){target.classList.remove('run');void target.offsetHeight;target.classList.add('run');all('.trip .art,.mask b',target).forEach(e=>e.getAnimations().forEach(a=>{a.cancel();a.play()}))}}),{threshold:.15});all('[data-type=heading],#W20,#PQ03,#PQ18').forEach(e=>observer.observe(e))}
+}
+init();</script>
 </body>
 </html>
-
-
